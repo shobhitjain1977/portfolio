@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">YN<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+    </ul>
+    <button class="dark-toggle" id="darkToggle" title="Toggle dark mode">
+      <span class="sun">&#9728;</span>
+      <span class="moon">&#9790;</span>
+    </button>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <h1 class="page-title">Get In <span class="highlight">Touch</span></h1>
+      <p class="page-sub">Have a project or opportunity? I'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <h2>Let's talk</h2>
+        <p>I'm currently available for internships and freelance projects. Feel free to reach out!</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-icon">&#9993;</span>
+            <span>shobhitjain1977@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">&#128205;</span>
+            <span>Nashik, Maharashtra</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">&#128279;</span>
+            <a href="https://www.linkedin.com/in/shobhit-jain-0724852b0/" target="_blank">linkedin.com/in/shobhitjain</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">&#128008;</span>
+            <a href="https://github.com/shobhitjain1977" target="_blank">github.com/shobhitjain</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form-box">
+        <form id="contact-form">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" placeholder="Rahul Sharma" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="rahul@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Internship opportunity" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width" id="submit-btn">Send Message</button>
+          <div id="form-status" class="form-status"></div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Built with HTML, CSS & JS &mdash; <a href="https://github.com" target="_blank">GitHub</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

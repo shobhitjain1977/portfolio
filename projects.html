@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-logo">YN<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="dark-toggle" id="darkToggle" title="Toggle dark mode">
+      <span class="sun">&#9728;</span>
+      <span class="moon">&#9790;</span>
+    </button>
+    <button class="hamburger" id="hamburger">&#9776;</button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <h1 class="page-title">My <span class="highlight">Projects</span></h1>
+      <p class="page-sub">Things I've built while learning web development.</p>
+    </div>
+  </section>
+
+  <!-- FILTER BUTTONS -->
+  <div class="filter-row">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="frontend">Frontend</button>
+    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+  </div>
+
+  <!-- PROJECTS GRID -->
+  <section class="projects-section">
+    <div class="projects-grid">
+
+      <div class="project-card" data-category="frontend">
+        <div class="project-img" style="background:#6366f1;">
+          <span class="project-emoji">&#128290;</span>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Frontend</span>
+          <h3>Calculator App</h3>
+          <p>A fully functional calculator built with HTML, CSS, and JavaScript. Supports basic arithmetic operations.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-sm">Live Demo</a>
+            <a href="#" class="btn-sm-outline">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="frontend">
+        <div class="project-img" style="background:#0ea5e9;">
+          <span class="project-emoji">&#9989;</span>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Frontend</span>
+          <h3>To-Do List App</h3>
+          <p>Add, complete, and delete tasks. Data is saved to localStorage so tasks persist after page refresh.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-sm">Live Demo</a>
+            <a href="#" class="btn-sm-outline">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="frontend">
+        <div class="project-img" style="background:#f59e0b;">
+          <span class="project-emoji">&#10067;</span>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Frontend</span>
+          <h3>Quiz App</h3>
+          <p>A 10-question quiz with score tracking. Uses JavaScript to check answers and display results at the end.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-sm">Live Demo</a>
+            <a href="#" class="btn-sm-outline">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card" data-category="fullstack">
+        <div class="project-img" style="background:#10b981;">
+          <span class="project-emoji">&#128101;</span>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Full Stack</span>
+          <h3>This Portfolio</h3>
+          <p>My personal portfolio website built from scratch using HTML, CSS, and JavaScript. Deployed on Netlify.</p>
+          <div class="project-tech">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="btn-sm">Live Demo</a>
+            <a href="#" class="btn-sm-outline">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Built with HTML, CSS & JS &mdash; <a href="https://github.com" target="_blank">GitHub</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
